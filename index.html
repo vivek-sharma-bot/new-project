@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile Card</title>
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.card {
+    background: #fff;
+    width: 320px;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 4px solid #667eea;
+}
+
+h2 {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.designation {
+    color: #667eea;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.bio {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.social-icons a {
+    text-decoration: none;
+    color: #fff;
+    margin: 0 8px;
+    font-size: 18px;
+    width: 35px;
+    height: 35px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.social-icons a.linkedin {
+    background: #0077b5;
+}
+
+.social-icons a.github {
+    background: #333;
+}
+
+.social-icons a:hover {
+    opacity: 0.8;
+    transform: scale(1.1);
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+    .card {
+        width: 90%;
+        padding: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <img src="vsss.jpeg" alt="Profile Image" class="profile-img">
+    <h2>Your Name</h2>
+    <div class="designation">Web Developer</div>
+    <p class="bio">
+        Passionate front-end developer who loves building
+        responsive and user-friendly websites.
+    </p>
+
+    <div class="social-icons">
+        <a href="#" class="linkedin"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" class="github"><i class="fab fa-github"></i></a>
+    </div>
+</div>
+
+</body>
+</html>
